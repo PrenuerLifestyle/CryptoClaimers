@@ -1,0 +1,11 @@
+# netlify.toml
+
+[build]
+  publish = "cryptoclaimers_bundle"
+  command = ""
+
+# Optional: redirect all routes to index.html (good for single-page apps)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
